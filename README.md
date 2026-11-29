@@ -1,4 +1,4 @@
-# Smart CodeFlurry — Mobile IoT & Universal Device Automation Platform
+# Smart CodeFlurry — Mobile IoT & Universal Device Automation Platform!
 
 A production-grade mobile IoT control, water infrastructure monitoring, and universal device automation platform built with **React Native (Expo SDK 52)**, **TypeScript**, a custom **Kotlin Native Bridge**, and the **Tuya IoT Android SDK 7.8.0**.
 
